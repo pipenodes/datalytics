@@ -1,0 +1,647 @@
+{
+  "scale_min": 1,
+  "scale_max": 10,
+  "data_root": "D:\\workspace\\pipeleap\\datalytics\\data",
+  "runs": [
+    {
+      "scale": 1,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 8087,
+        "peak_memory_bytes": 581419008,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 666.6667
+      },
+      "bronze": {
+        "duration_ms": 516,
+        "peak_memory_bytes": 119480320,
+        "disk_read_bytes": 18101444,
+        "disk_write_bytes": 38545886,
+        "peak_cpu_percent": 114.28571
+      },
+      "silver": {
+        "duration_ms": 440,
+        "peak_memory_bytes": 153604096,
+        "disk_read_bytes": 6934735,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 334.88373
+      },
+      "gold": {
+        "duration_ms": 95,
+        "peak_memory_bytes": 52355072,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 285.0
+      }
+    },
+    {
+      "scale": 1,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 7981,
+        "peak_memory_bytes": 572231680,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 614.28577
+      },
+      "bronze": {
+        "duration_ms": 332,
+        "peak_memory_bytes": 268709888,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 238.74347
+      },
+      "silver": {
+        "duration_ms": 304,
+        "peak_memory_bytes": 272670720,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 821.3904
+      },
+      "gold": {
+        "duration_ms": 56,
+        "peak_memory_bytes": 89526272,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 245.16129
+      }
+    },
+    {
+      "scale": 2,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 15874,
+        "peak_memory_bytes": 895098880,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 633.3334
+      },
+      "bronze": {
+        "duration_ms": 763,
+        "peak_memory_bytes": 291434496,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 127.81065
+      },
+      "silver": {
+        "duration_ms": 696,
+        "peak_memory_bytes": 304521216,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 657.1429
+      },
+      "gold": {
+        "duration_ms": 112,
+        "peak_memory_bytes": 91660288,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 914.2857
+      }
+    },
+    {
+      "scale": 2,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 17669,
+        "peak_memory_bytes": 912621568,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1483.871
+      },
+      "bronze": {
+        "duration_ms": 557,
+        "peak_memory_bytes": 504094720,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 346.6667
+      },
+      "silver": {
+        "duration_ms": 722,
+        "peak_memory_bytes": 482975744,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 862.5
+      },
+      "gold": {
+        "duration_ms": 87,
+        "peak_memory_bytes": 102563840,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 828.5714
+      }
+    },
+    {
+      "scale": 3,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 26343,
+        "peak_memory_bytes": 1176997888,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1241.3793
+      },
+      "bronze": {
+        "duration_ms": 1197,
+        "peak_memory_bytes": 391176192,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 138.2199
+      },
+      "silver": {
+        "duration_ms": 1425,
+        "peak_memory_bytes": 403374080,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 482.6087
+      },
+      "gold": {
+        "duration_ms": 133,
+        "peak_memory_bytes": 103145472,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 800.00006
+      }
+    },
+    {
+      "scale": 3,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 25714,
+        "peak_memory_bytes": 1206562816,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1116.9811
+      },
+      "bronze": {
+        "duration_ms": 951,
+        "peak_memory_bytes": 738471936,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 314.28574
+      },
+      "silver": {
+        "duration_ms": 1538,
+        "peak_memory_bytes": 677457920,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1002.3529
+      },
+      "gold": {
+        "duration_ms": 98,
+        "peak_memory_bytes": 112205824,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 683.7988
+      }
+    },
+    {
+      "scale": 4,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 35558,
+        "peak_memory_bytes": 1520193536,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1514.563
+      },
+      "bronze": {
+        "duration_ms": 1608,
+        "peak_memory_bytes": 503316480,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 201.11732
+      },
+      "silver": {
+        "duration_ms": 1747,
+        "peak_memory_bytes": 475537408,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 755.0562
+      },
+      "gold": {
+        "duration_ms": 149,
+        "peak_memory_bytes": 119369728,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 687.5
+      }
+    },
+    {
+      "scale": 4,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 34384,
+        "peak_memory_bytes": 1493303296,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1581.1765
+      },
+      "bronze": {
+        "duration_ms": 1154,
+        "peak_memory_bytes": 946188288,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 385.7143
+      },
+      "silver": {
+        "duration_ms": 1412,
+        "peak_memory_bytes": 814034944,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 985.71436
+      },
+      "gold": {
+        "duration_ms": 102,
+        "peak_memory_bytes": 120553472,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1085.7142
+      }
+    },
+    {
+      "scale": 5,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 42638,
+        "peak_memory_bytes": 1820295168,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1611.1111
+      },
+      "bronze": {
+        "duration_ms": 2020,
+        "peak_memory_bytes": 582778880,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 117.39131
+      },
+      "silver": {
+        "duration_ms": 2326,
+        "peak_memory_bytes": 571654144,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 575.0
+      },
+      "gold": {
+        "duration_ms": 159,
+        "peak_memory_bytes": 136945664,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 955.2239
+      }
+    },
+    {
+      "scale": 5,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 42962,
+        "peak_memory_bytes": 1819963392,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1555.5554
+      },
+      "bronze": {
+        "duration_ms": 1423,
+        "peak_memory_bytes": 1146433536,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 327.27274
+      },
+      "silver": {
+        "duration_ms": 1994,
+        "peak_memory_bytes": 985382912,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 987.50006
+      },
+      "gold": {
+        "duration_ms": 115,
+        "peak_memory_bytes": 133775360,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 848.6188
+      }
+    },
+    {
+      "scale": 6,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 51295,
+        "peak_memory_bytes": 2092175360,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1300.0
+      },
+      "bronze": {
+        "duration_ms": 2546,
+        "peak_memory_bytes": 681480192,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 134.07822
+      },
+      "silver": {
+        "duration_ms": 3342,
+        "peak_memory_bytes": 671748096,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 562.5
+      },
+      "gold": {
+        "duration_ms": 182,
+        "peak_memory_bytes": 121466880,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 485.7143
+      }
+    },
+    {
+      "scale": 6,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 51140,
+        "peak_memory_bytes": 2110095360,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1721.5192
+      },
+      "bronze": {
+        "duration_ms": 1743,
+        "peak_memory_bytes": 1363763200,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 436.36365
+      },
+      "silver": {
+        "duration_ms": 4467,
+        "peak_memory_bytes": 1174560768,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 931.76465
+      },
+      "gold": {
+        "duration_ms": 138,
+        "peak_memory_bytes": 88801280,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1187.5
+      }
+    },
+    {
+      "scale": 7,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 60549,
+        "peak_memory_bytes": 2376982528,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1420.5883
+      },
+      "bronze": {
+        "duration_ms": 2831,
+        "peak_memory_bytes": 757641216,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 146.66667
+      },
+      "silver": {
+        "duration_ms": 4464,
+        "peak_memory_bytes": 788250624,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 450.0
+      },
+      "gold": {
+        "duration_ms": 201,
+        "peak_memory_bytes": 133468160,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 846.1538
+      }
+    },
+    {
+      "scale": 7,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 60412,
+        "peak_memory_bytes": 2400444416,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1421.1764
+      },
+      "bronze": {
+        "duration_ms": 2051,
+        "peak_memory_bytes": 1572552704,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 424.3094
+      },
+      "silver": {
+        "duration_ms": 6166,
+        "peak_memory_bytes": 1345912832,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 757.1428
+      },
+      "gold": {
+        "duration_ms": 154,
+        "peak_memory_bytes": 179089408,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1736.4707
+      }
+    },
+    {
+      "scale": 8,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 70053,
+        "peak_memory_bytes": 2602926080,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1510.0
+      },
+      "bronze": {
+        "duration_ms": 3351,
+        "peak_memory_bytes": 865783808,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 176.27118
+      },
+      "silver": {
+        "duration_ms": 5132,
+        "peak_memory_bytes": 976592896,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 502.6178
+      },
+      "gold": {
+        "duration_ms": 235,
+        "peak_memory_bytes": 174497792,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1030.7692
+      }
+    },
+    {
+      "scale": 8,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 67315,
+        "peak_memory_bytes": 2644365312,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1456.8094
+      },
+      "bronze": {
+        "duration_ms": 2110,
+        "peak_memory_bytes": 1792503808,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 357.14285
+      },
+      "silver": {
+        "duration_ms": 5014,
+        "peak_memory_bytes": 1704239104,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 987.50006
+      },
+      "gold": {
+        "duration_ms": 159,
+        "peak_memory_bytes": 155033600,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1226.6667
+      }
+    },
+    {
+      "scale": 9,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 69583,
+        "peak_memory_bytes": 2922790912,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1563.9343
+      },
+      "bronze": {
+        "duration_ms": 3416,
+        "peak_memory_bytes": 928489472,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 134.83147
+      },
+      "silver": {
+        "duration_ms": 5438,
+        "peak_memory_bytes": 1134284800,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1285.7142
+      },
+      "gold": {
+        "duration_ms": 250,
+        "peak_memory_bytes": 192049152,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1057.1428
+      }
+    },
+    {
+      "scale": 9,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 68839,
+        "peak_memory_bytes": 2982883328,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1880.7693
+      },
+      "bronze": {
+        "duration_ms": 2732,
+        "peak_memory_bytes": 2002890752,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 342.85718
+      },
+      "silver": {
+        "duration_ms": 7045,
+        "peak_memory_bytes": 1901658112,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1014.28577
+      },
+      "gold": {
+        "duration_ms": 208,
+        "peak_memory_bytes": 241344512,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1177.7778
+      }
+    },
+    {
+      "scale": 10,
+      "suite": "sequential",
+      "generate": {
+        "duration_ms": 77217,
+        "peak_memory_bytes": 3130855424,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1699.9999
+      },
+      "bronze": {
+        "duration_ms": 3936,
+        "peak_memory_bytes": 1020723200,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 128.57143
+      },
+      "silver": {
+        "duration_ms": 7761,
+        "peak_memory_bytes": 1193664512,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 600.0
+      },
+      "gold": {
+        "duration_ms": 296,
+        "peak_memory_bytes": 196272128,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1342.8572
+      }
+    },
+    {
+      "scale": 10,
+      "suite": "parallel",
+      "generate": {
+        "duration_ms": 77061,
+        "peak_memory_bytes": 3164606464,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1730.0
+      },
+      "bronze": {
+        "duration_ms": 2820,
+        "peak_memory_bytes": 2215698432,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 338.82355
+      },
+      "silver": {
+        "duration_ms": 15123,
+        "peak_memory_bytes": 1918681088,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 855.55554
+      },
+      "gold": {
+        "duration_ms": 221,
+        "peak_memory_bytes": 221863936,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 0,
+        "peak_cpu_percent": 1494.8572
+      }
+    }
+  ]
+}
